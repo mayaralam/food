@@ -12,6 +12,25 @@ import alaa from "../assets/alaa.png";
 import trip from "../assets/trip.jpg";
 export default function locations() {
   const [locas, locaSet] = useState([
+     {
+      image: fool,
+      rate: " 4.4",
+      name: " عم زغلول",
+      mapLink: "https://share.google/ewFdUkWobn5rzXLwi",
+    },
+
+    {
+      image: ameen,
+      rate: " 4.5",
+      name: " عم امين",
+      mapLink: "https://share.google/oeMd3i2nVUllsUsAS",
+    },
+     {
+      image: alaa,
+      rate: "4.8 ",
+      name: "كشري ابو علاء",
+      mapLink: "https://share.google/b5e6yVDq1JlQ37lmn",
+    },
     {
       image: santo,
       rate: "4.6",
@@ -36,19 +55,7 @@ export default function locations() {
       name: "Burger Republic",
       mapLink: "https://maps.app.goo.gl/kTFFsuJzGLEkeHEX9",
     },
-    {
-      image: fool,
-      rate: " 4.4",
-      name: " عم زغلول",
-      mapLink: "https://share.google/ewFdUkWobn5rzXLwi",
-    },
-
-    {
-      image: ameen,
-      rate: " 4.5",
-      name: " عم امين",
-      mapLink: "https://share.google/oeMd3i2nVUllsUsAS",
-    },
+   
     {
       image: trip,
       rate: " 4.6",
@@ -61,12 +68,7 @@ export default function locations() {
       name: "حواوشي لافا",
       mapLink: "https://share.google/eYITTkcWfv9C7eihv",
     },
-    {
-      image: alaa,
-      rate: "4.8 ",
-      name: "كشري ابو علاء",
-      mapLink: "https://share.google/b5e6yVDq1JlQ37lmn",
-    },
+   
   ]);
   return (
     <div className="bg-orange-50 ">
